@@ -1,0 +1,88 @@
+/* Earthy, static palette */
+:root {
+  --sand: #e6d9c3;      /* page background */
+  --cream: #f4ecdd;     /* clock card */
+  --bark: #4a3a2a;      /* main text */
+  --clay: #a8643c;      /* accent / button */
+  --clay-dark: #8a4f2d; /* button hover */
+  --olive: #6f7545;     /* secondary text */
+  --stone: #cbbca1;     /* borders */
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--sand);
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--bark);
+}
+
+.clock {
+  background: var(--cream);
+  border: 2px solid var(--stone);
+  border-radius: 16px;
+  padding: 40px 48px;
+  text-align: center;
+  box-shadow: 0 6px 16px rgba(74, 58, 42, 0.15);
+}
+
+.day {
+  font-size: 1.1rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--olive);
+  margin-bottom: 12px;
+}
+
+.time {
+  font-family: "Courier New", monospace;
+  font-size: 4.5rem;
+  font-weight: bold;
+  color: var(--bark);
+}
+
+.colon {
+  color: var(--clay);
+  margin: 0 2px;
+}
+
+.period {
+  font-size: 1.4rem;
+  margin-left: 10px;
+  color: var(--olive);
+}
+
+.date {
+  margin-top: 12px;
+  font-size: 1.1rem;
+  color: var(--bark);
+}
+
+.toggle {
+  margin-top: 24px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: var(--clay);
+  color: var(--cream);
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.toggle:hover {
+  background: var(--clay-dark);
+}
+
+@media (max-width: 520px) {
+  .clock { padding: 28px 20px; }
+  .time { font-size: 2.6rem; }
+  .period { font-size: 1rem; }
+}
